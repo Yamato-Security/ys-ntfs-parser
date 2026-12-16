@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 First version of Yamato Security's fork, based on sootmark-ntfslog 0.1.0 (Sootmark/ntfslog b885856).
 

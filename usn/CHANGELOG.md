@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 ### Changed
 - Moved into [ys-ntfs-parser](https://github.com/Yamato-Security/ys-ntfs-parser) (`usn/`): the crate

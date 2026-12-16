@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 First version: one workspace for Yamato Security's NTFS parsers. (@YamatoSecurity)
 
